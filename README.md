@@ -56,4 +56,4 @@ Built Python instrumentation GUIs (PyQt5) for lab equipment via GPIB for DC powe
 ## Contact
 
 [![Email](https://img.shields.io/badge/mathieu@danthine.com-EA4335?logo=gmail&logoColor=white)](mailto:mathieu@danthine.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)]([https://linkedin.com/in/](https://www.linkedin.com/in/mathieu-danthine-526438292/))
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mathieu-danthine-526438292/)
