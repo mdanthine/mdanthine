@@ -37,7 +37,7 @@ French native · English bilingual · Slovak conversational · German intermedia
 | Repository | What it is |
 |---|---|
 | [pace.lab](https://github.com/mathieu-danthine/pace.lab) | Running analytics dashboard. Strava OAuth2 + Garmin Connect, ATL/CTL/TSB training load, Python/Dash |
-| [SkyAli](https://github.com/mathieu-danthine/SkyAli) | Full-stack community directory. React + Node.js + MongoDB, YouTube/Twitch/Discord APIs, Docker, AWS EC2 |
+| [SkyAli](https://github.com/mathieu-danthine/SkyAli) | Full-stack community directory. React + Node.js + MongoDB, YouTube/Twitch/Discord APIs, Docker, VPS |
 | [AliAddons](https://github.com/mathieu-danthine/AliAddons) | ChatTriggers module for Hypixel Skyblock. Chat protocol parsing, event-driven architecture, 2000+ users |
 | [FSMP](https://github.com/mathieu-danthine/FSMP) | Finite state automaton tool. NFA→DFA, minimization, custom graph layout algorithms, PyQt5 |
 | [floyd-warshall-visualizer](https://github.com/mathieu-danthine/floyd-warshall-visualizer) | Floyd-Warshall step-by-step. path reconstruction, negative cycle detection, PyQt5 |
