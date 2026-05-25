@@ -28,7 +28,6 @@ French native · English bilingual · Slovak conversational · German intermedia
 ![Pandas](https://img.shields.io/badge/Pandas-150458?logo=pandas&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557c?logo=python&logoColor=white)
-![Cisco](https://img.shields.io/badge/CCNA-1BA0D7?logo=cisco&logoColor=white)
 
 ---
 
