@@ -40,6 +40,7 @@ French native · English bilingual · Slovak conversational · German intermedia
 | [AliAddons](https://github.com/mathieu-danthine/AliAddons) | ChatTriggers module for Hypixel Skyblock. Chat protocol parsing, event-driven architecture, 2000+ users |
 | [FSMP](https://github.com/mathieu-danthine/FSMP) | Finite state automaton tool. NFA→DFA, minimization, custom graph layout algorithms, PyQt5 |
 | [floyd-warshall-visualizer](https://github.com/mathieu-danthine/floyd-warshall-visualizer) | Floyd-Warshall step-by-step. path reconstruction, negative cycle detection, PyQt5 |
+| [mod-drafts](https://github.com/mathieu-danthine/mod-drafts) | Fabric mod sandbox for Minecraft 1.20.4. Chat event interception pipeline, in-world ESP renderer, HUD overlay system. Kotlin/Java |
 
 ---
 
