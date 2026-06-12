@@ -1,6 +1,10 @@
 # Mathieu Danthine
 
-Engineering student at EFREI Paris (Cybersecurity major, class of 2028), looking for a 20-week cybersecurity internship between November 2026 to April 2027.
+Engineering student at EFREI Paris (Cybersecurity major, class of 2028), 
+transitioning into cybersecurity with a background in infrastructure and 
+full-stack development. Currently deploying an open-source SIEM/XDR platform 
+(Wazuh, Proxmox, pfSense) as part of a group RFP response. Seeking a 20-week 
+SOC/Blue Team internship, November 2026 – April 2027.
 
 French native · English bilingual · Slovak conversational · German intermediate
 
@@ -16,7 +20,14 @@ French native · English bilingual · Slovak conversational · German intermedia
 ![SQL](https://img.shields.io/badge/SQL-4479a1?logo=mysql&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=white)
 ![HTML/CSS](https://img.shields.io/badge/HTML%2FCSS-E34F26?logo=html5&logoColor=white)
- 
+
+ **Security**  
+![Wazuh](https://img.shields.io/badge/Wazuh-005571?logo=wazuh&logoColor=white)
+![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?logo=wireshark&logoColor=white)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?logo=kalilinux&logoColor=white)
+![pfSense](https://img.shields.io/badge/pfSense-212121?logoColor=white)
+![Proxmox](https://img.shields.io/badge/Proxmox-E57000?logo=proxmox&logoColor=white)
+
 **Tools & Libraries**  
 ![Docker](https://img.shields.io/badge/Docker-2496ed?logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
@@ -35,6 +46,7 @@ French native · English bilingual · Slovak conversational · German intermedia
 
 | Repository | What it is |
 |---|---|
+| OSIRIS *(coming soon)* | Open-source SIEM/XDR deployment. Wazuh, Proxmox, pfSense, Docker — group RFP response, in progress |
 | [pace.lab](https://github.com/mathieu-danthine/pace.lab) | Running analytics dashboard. Strava OAuth2 + Garmin Connect, ATL/CTL/TSB training load, Python/Dash |
 | [SkyAli](https://github.com/mathieu-danthine/SkyAli) | Full-stack community directory. React + Node.js + MongoDB, YouTube/Twitch/Discord APIs, Docker, VPS |
 | [AliAddons](https://github.com/mathieu-danthine/AliAddons) | ChatTriggers module for Hypixel Skyblock. Chat protocol parsing, event-driven architecture, 2000+ users |
