@@ -46,7 +46,7 @@ French native · English bilingual · Slovak conversational · German intermedia
 
 | Repository | What it is |
 |---|---|
-| [OSIRIS](https://github.com/TheOnlyChou/OSIRISSentinel) | Open-source SIEM/XDR deployment. Wazuh, Proxmox, pfSense, Docker — group RFP response, in progress |
+| [OSIRIS](https://github.com/mdanthine/OSIRIS) | Open-source SIEM/XDR deployment. Wazuh, Proxmox, pfSense, Docker — group RFP response |
 | [pace.lab](https://github.com/mathieu-danthine/pace.lab) | Running analytics dashboard. Strava OAuth2 + Garmin Connect, ATL/CTL/TSB training load, Python/Dash |
 | [SkyAli](https://github.com/mathieu-danthine/SkyAli) | Full-stack community directory. React + Node.js + MongoDB, YouTube/Twitch/Discord APIs, Docker, VPS |
 | [AliAddons](https://github.com/mathieu-danthine/AliAddons) | ChatTriggers module for Hypixel Skyblock. Chat protocol parsing, event-driven architecture, 2000+ users |
