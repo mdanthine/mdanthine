@@ -1,10 +1,6 @@
 # Mathieu Danthine
 
-Engineering student at EFREI Paris (Cybersecurity major, class of 2028), 
-transitioning into cybersecurity with a background in infrastructure and 
-full-stack development. Currently deploying an open-source SIEM/XDR platform 
-(Wazuh, Proxmox, pfSense) as part of a group RFP response. Seeking a 20-week 
-SOC/Blue Team internship, November 2026 – April 2027.
+Engineering student at EFREI Paris (Cybersecurity & Infrastructures, class of 2028). Built OSIRIS, a self-hosted SIEM/XDR platform, as infrastructure and detection lead. Also work on full-stack systems and general infrastructure — OAuth2, Docker, reverse proxies. Looking for a 20-week cybersecurity internship, November 2026 – April 2027.
 
 French native · English bilingual · Slovak conversational · German intermediate
 
