@@ -1,6 +1,7 @@
 # Mathieu Danthine
 
-Engineering student at EFREI Paris (Cybersecurity & Infrastructures, class of 2028). Built OSIRIS, a self-hosted SIEM/XDR platform, as infrastructure and detection lead. Also work on full-stack systems and general infrastructure — OAuth2, Docker, reverse proxies. Looking for a 20-week cybersecurity internship, November 2026 – April 2027.
+Engineering student at EFREI Paris (Cybersecurity & Infrastructures, class of 2028).
+Trainee at EUROCONTORL EATM-CERT (10/2026 - 03/2027)
 
 French native · English bilingual · Slovak conversational · German intermediate
 
