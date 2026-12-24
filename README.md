@@ -1,6 +1,7 @@
 # Mathieu Danthine
 
 Engineering student at EFREI Paris (Cybersecurity & Infrastructures, class of 2028).
+
 Trainee at EUROCONTORL EATM-CERT (10/2026 - 03/2027)
 
 French native · English bilingual · Slovak conversational · German intermediate
